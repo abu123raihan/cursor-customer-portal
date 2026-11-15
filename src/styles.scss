@@ -1,4 +1,6 @@
 // Global entry — project styles only (Material theme wrapped as portal-material-theme).
 @use "./styles/portal-material-theme";
 @use "./styles/portal-tokens";
+@use "./styles/ak-tokens";
+@use "./styles/ak-framework";
 @use "./styles/portal-base";

@@ -1,0 +1,62 @@
+// Storefront brand mapped onto the shared ak- token names.
+// Light is the current storefront. Dark applies only when data-theme="dark".
+
+:root,
+[data-theme="light"] {
+  --ak-primary: var(--portal-primary);
+  --ak-primary-rgb: 159, 32, 137;
+  --ak-secondary: var(--portal-ink-secondary);
+  --ak-success: #1b8a3e;
+  --ak-danger: #d32f2f;
+  --ak-warning: #ed6c02;
+  --ak-info: #0277bd;
+  --ak-bg: var(--portal-surface);
+  --ak-surface: var(--portal-card);
+  --ak-text: var(--portal-ink);
+  --ak-text-muted: var(--portal-muted);
+  --ak-border: var(--portal-border);
+  --ak-font: var(--portal-font);
+  --ak-font-size: 14px;
+  --ak-line-height: 1.45;
+  --ak-space-1: 0.25rem;
+  --ak-space-2: 0.5rem;
+  --ak-space-3: 0.75rem;
+  --ak-space-4: 1rem;
+  --ak-space-5: 1.5rem;
+  --ak-space-6: 2rem;
+  --ak-radius-sm: var(--portal-radius);
+  --ak-radius-md: var(--portal-radius);
+  --ak-radius-lg: var(--portal-radius-lg);
+  --ak-shadow-sm: var(--portal-shadow);
+  --ak-shadow-md: var(--portal-shadow-hover);
+  --ak-focus: 0 0 0 0.2rem rgba(var(--ak-primary-rgb), 0.25);
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --ak-primary: #e38ad4;
+  --ak-primary-rgb: 227, 138, 212;
+  --ak-secondary: #bdbdbd;
+  --ak-success: #81c784;
+  --ak-danger: #ef9a9a;
+  --ak-warning: #ffcc80;
+  --ak-info: #81d4fa;
+  --ak-bg: #121212;
+  --ak-surface: #1e1e1e;
+  --ak-text: #f5f5f5;
+  --ak-text-muted: #bdbdbd;
+  --ak-border: #333333;
+  --portal-surface: var(--ak-bg);
+  --portal-card: var(--ak-surface);
+  --portal-ink: var(--ak-text);
+  --portal-muted: var(--ak-text-muted);
+  --portal-border: var(--ak-border);
+  color-scheme: dark;
+}
+
+.mat-icon.ak-icon {
+  font-size: 1rem;
+  width: 1rem;
+  height: 1rem;
+  line-height: 1;
+}
