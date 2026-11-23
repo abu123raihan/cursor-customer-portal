@@ -48,7 +48,7 @@
       </mat-form-field>
       <mat-form-field appearance="outline">
         <mat-label>Phone</mat-label>
-        <input matInput formControlName="phone" />
+        <input matInput formControlName="phone" placeholder="00000 00000" maxlength="11" inputmode="numeric" (input)="maskPhone($event)" />
       </mat-form-field>
       <mat-form-field appearance="outline">
         <mat-label>Message</mat-label>

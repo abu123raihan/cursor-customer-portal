@@ -1,0 +1,10 @@
+---
+description: Mobile numbers are exactly 10 digits with a 00000 00000 mask
+alwaysApply: true
+---
+
+# Mobile number
+
+A mobile or phone field is exactly 10 digits. Blank is allowed only when the field is optional.
+
+Show the mask `00000 00000` while typing. Store digits only. Do not ask again.

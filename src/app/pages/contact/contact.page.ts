@@ -31,9 +31,20 @@ export class ContactPage {
     this.form = fb.nonNullable.group({
       name: ["", Validators.required],
       email: ["", [Validators.required, Validators.email]],
-      phone: [""],
+      phone: ["", [(control) => {
+        const digits = String(control.value ?? "").replace(/\D/g, "");
+        return digits.length === 0 || digits.length === 10 ? null : { mobile: true };
+      }]],
       message: ["", [Validators.required, Validators.minLength(10)]]
     });
+  }
+
+  maskPhone(event: Event): void {
+    const input = event.target as HTMLInputElement;
+    const digits = input.value.replace(/\D/g, "").slice(0, 10);
+    const masked = digits.length <= 5 ? digits : `${digits.slice(0, 5)} ${digits.slice(5)}`;
+    this.form.controls.phone.setValue(digits, { emitEvent: false });
+    input.value = masked;
   }
 
   submit(): void {
